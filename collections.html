@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Collections | BELGERY</title>
+  <meta name="description" content="Browse BELGERY handmade leather goods by collection: bags, belts, wallets, sleeves and accessories." />
+  <link rel="preconnect" href="https://docs.google.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="collections">
+  <div class="page-bg texture-bg"></div>
+  <header class="site-header liquid-surface" data-glass>
+    <a class="brand-mark" href="index.html" aria-label="BELGERY home">
+      <span class="brand-icon">▰</span>
+      <span><strong>BELGERY</strong><small>COLLECTION</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="collections.html" aria-current="page">Collections</a>
+      <a href="custom-orders.html">Custom Orders</a>
+      <a class="nav-pill" href="https://wa.me/27769925371" target="_blank" rel="noreferrer">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-collections slim-hero" aria-labelledby="collections-title">
+      <div class="hero-light compact"></div>
+      <div class="hero-panel liquid-surface" data-glass>
+        <p class="eyebrow">BELGERY catalogue</p>
+        <h1 id="collections-title">Collections</h1>
+        <p class="hero-copy">Browse by subcategory. Every filter below is generated from the <strong>collection</strong> column in the Google Sheet.</p>
+      </div>
+    </section>
+
+    <section class="collection-dock liquid-surface" data-glass>
+      <div class="dock-title">
+        <span>Filter catalogue</span>
+        <small id="productCount">Loading products…</small>
+      </div>
+      <div id="collectionFilters" class="collection-filters" aria-label="Collection filters"></div>
+    </section>
+
+    <section class="product-section">
+      <div id="productsGrid" class="products-grid" aria-live="polite"></div>
+      <div id="productsEmpty" class="empty-state liquid-surface" data-glass hidden>
+        <h3>No products found.</h3>
+        <p>Check that your Google Sheet has product rows and that <strong>available</strong> is not set to <strong>NO</strong>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>BELGERY Collection</span>
+    <span>Collections generated from Google Sheets</span>
+  </footer>
+
+  <div id="productModal" class="modal" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

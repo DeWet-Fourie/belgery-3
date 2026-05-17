@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BELGERY Collection | Handmade Leather Goods</title>
+  <meta name="description" content="BELGERY creates handmade leather pieces with character. Explore small-batch bags, belts, sleeves and custom leather goods." />
+  <link rel="preconnect" href="https://docs.google.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div class="page-bg"></div>
+  <header class="site-header liquid-surface" data-glass>
+    <a class="brand-mark" href="index.html" aria-label="BELGERY home">
+      <span class="brand-icon">▰</span>
+      <span><strong>BELGERY</strong><small>COLLECTION</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="custom-orders.html">Custom Orders</a>
+      <a class="nav-pill" href="https://wa.me/27769925371" target="_blank" rel="noreferrer">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-home" aria-labelledby="hero-title">
+      <div class="hero-light"></div>
+      <div class="hero-smoke"></div>
+      <div class="hero-panel liquid-surface" data-glass>
+        <p class="eyebrow">Small-batch leather goods</p>
+        <h1 id="hero-title">Leather pieces made to be carried, used and remembered.</h1>
+        <p class="hero-copy">A premium digital catalogue for handmade BELGERY leather goods — bags, belts, sleeves and commissioned pieces, presented without the weight of a full online store.</p>
+        <div class="action-row">
+          <a class="liquid-button primary" href="collections.html"><span>Explore Collection</span></a>
+          <a class="liquid-button ghost" href="custom-orders.html"><span>Custom Orders</span></a>
+        </div>
+      </div>
+      <div class="trust-strip liquid-surface" data-glass>
+        <div><b>Small Batch</b><span>Limited handmade runs</span></div>
+        <div><b>South Africa</b><span>Delivery & collection</span></div>
+        <div><b>Direct Enquiry</b><span>No expensive checkout system</span></div>
+      </div>
+    </section>
+
+    <section class="section intro-grid">
+      <article class="value-card liquid-surface" data-glass>
+        <span class="card-index">01</span>
+        <h2>Natural leather</h2>
+        <p>Grain, tone and slight variation are part of the item’s identity — each piece should feel personal, not factory-flat.</p>
+      </article>
+      <article class="value-card liquid-surface" data-glass>
+        <span class="card-index">02</span>
+        <h2>Handmade detail</h2>
+        <p>Stitched finishing, practical proportions and durable hardware create the quiet value behind the product.</p>
+      </article>
+      <article class="value-card liquid-surface" data-glass>
+        <span class="card-index">03</span>
+        <h2>Updated by sheet</h2>
+        <p>Products and collection categories are pulled from the Google Sheet, so the catalogue can change without touching code.</p>
+      </article>
+    </section>
+
+    <section class="section section-heading">
+      <p class="eyebrow">Live from the catalogue sheet</p>
+      <h2>Featured pieces</h2>
+      <p>These cards are generated from rows marked <strong>featured = YES</strong> in the Google Sheet.</p>
+    </section>
+
+    <section class="product-section">
+      <div id="featuredGrid" class="products-grid featured-grid" aria-live="polite"></div>
+      <div id="featuredEmpty" class="empty-state liquid-surface" data-glass hidden>
+        <h3>No featured products yet.</h3>
+        <p>Set <strong>featured</strong> to <strong>YES</strong> in the Google Sheet to show products here.</p>
+      </div>
+    </section>
+
+    <section class="section collection-preview liquid-surface" data-glass>
+      <div>
+        <p class="eyebrow">Automatic collections</p>
+        <h2>Categories build themselves.</h2>
+        <p>The site reads the <strong>collection</strong> column in the sheet and turns each unique value into a clear catalogue category.</p>
+      </div>
+      <div id="homeCollectionChips" class="collection-chips"></div>
+    </section>
+
+    <section class="section final-cta liquid-surface" data-glass>
+      <p class="eyebrow">Commissioned pieces</p>
+      <h2>Need something made around you?</h2>
+      <p>Send BELGERY the product type, size, preferred leather tone and any reference images. The request starts with a direct WhatsApp conversation.</p>
+      <div class="action-row">
+        <a class="liquid-button primary" href="custom-orders.html"><span>Start Custom Order</span></a>
+        <a class="liquid-button ghost" href="collections.html"><span>View Collections</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>BELGERY Collection</span>
+    <span>Premium catalogue website powered by Google Sheets</span>
+  </footer>
+
+  <div id="productModal" class="modal" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
